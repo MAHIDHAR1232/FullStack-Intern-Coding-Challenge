@@ -4,8 +4,7 @@ A full-stack web application built with **React + Vite + Tailwind CSS**, **Expre
 
 ---
 
-## 📂 Project Structure
-
+## 📂 Project Structure 
 ```
 roxiler-task/
 ├── server/          → Express backend (Node.js + MySQL)
