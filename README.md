@@ -11,7 +11,6 @@ roxiler-task/
 ├── client/          → React frontend (Vite + Tailwind CSS)
 └── README.md
 ```
-
 ---
 
 ## ⚙️ Backend Setup (Express + MySQL)
